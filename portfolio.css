@@ -264,3 +264,75 @@ p,.executive-hero .hero-copy{font-size:1.0625rem;line-height:1.82;letter-spacing
 }
 .work-experience .experience-item p{max-width:70ch}
 .work-experience .experience-divider{width:100%;height:1px;background:var(--line)}
+
+/* Launch polish: NEURO's brand green, restored Version 4 motion, and responsive refinements. */
+:root{
+  --brand-green:#94ab22;
+  --secondary-color:var(--brand-green);
+  --third-color:var(--brand-green);
+  --accent-tint:rgba(148,171,34,.13);
+  --line:rgba(210,225,209,.17);
+}
+.video-wrapper{
+  position:fixed;inset:0;width:100%;height:100%;opacity:1;pointer-events:none;
+  background:#080b0a url("background-poster.webp") center center / cover no-repeat;
+}
+.video-wrapper video{
+  width:100%;height:100%;inset:0;object-fit:cover;object-position:center;opacity:.93;
+}
+.video-wrapper::before{
+  background:linear-gradient(105deg,rgba(5,8,6,.16) 0%,rgba(5,8,6,.34) 36%,rgba(5,8,6,.50) 100%);
+}
+h1 span.color,h2 span.color,h3 span.color{
+  color:var(--brand-green);
+  background-image:none;
+  -webkit-text-fill-color:var(--brand-green);
+}
+.visiblo-btn-color{
+  background:var(--brand-green);border-color:var(--brand-green);
+  color:#101506!important;box-shadow:none;
+}
+.visiblo-btn-color:hover,.visiblo-btn-color:focus-visible{
+  background:var(--brand-green);border-color:var(--brand-green);filter:brightness(1.11);color:#101506!important;
+}
+.visiblo-btn:hover,.visiblo-btn:focus-visible{color:var(--brand-green);border-color:var(--brand-green)}
+.hero-overline,.text-link,.profile-location i,.research-list summary i,.discipline-icon,.github-icon,.contact-list a i,.featured-release .release-artist,.project-body .mini-label,.mini-label{color:var(--brand-green)}
+.text-link:hover,.text-link:focus-visible{color:#fff}
+.icon-bar a.active,.icon-bar a:hover,.icon-bar a:focus-visible{color:var(--brand-green);background:var(--accent-tint)}
+.social-links a:hover,.social-links a:focus-visible,.contact-list a:hover{border-color:var(--brand-green);background:var(--accent-tint)}
+.discipline-icon{background:rgba(148,171,34,.06)}
+.featured-release{border-color:rgba(148,171,34,.38)!important}
+.skip{background:var(--brand-green)}
+body.menu-open{overflow:hidden}
+@media(min-width:992px) and (max-height:760px){
+  .profile-box-wrap{max-height:calc(100dvh - 28px);overflow-y:auto;border-radius:25px;scrollbar-width:thin}
+  .profile-box-inner{gap:12px;padding:14px}
+  .portrait-frame{max-height:clamp(150px,calc(100dvh - 360px),280px)}
+  .profile-box .portrait-frame .profile-portrait{object-fit:cover;object-position:center 38%}
+}
+@media(max-width:991px){
+  .video-wrapper video{opacity:.88}
+  .video-wrapper::before{background:rgba(5,8,6,.39)}
+  .menu-toggle{border-color:rgba(148,171,34,.42)}
+  .mobile-nav a:hover,.mobile-nav a:focus-visible{color:var(--brand-green)}
+}
+@media(max-width:540px){
+  .profile-box-wrap{margin-top:48px}
+  .profile-box .portrait-frame{max-width:290px;max-height:290px;margin-inline:auto}
+  .hero-section{padding-top:44px}
+  .action-button{min-height:48px}
+  .mobile-nav a{min-height:46px}
+  .video-wrapper video{object-position:53% center}
+}
+@media(max-width:360px){
+  .wrapper{padding-inline:13px}
+  .executive-hero h1{font-size:clamp(2rem,9.4vw,2.3rem)}
+  .buttons-holder{align-items:stretch;width:100%;gap:10px}
+  .buttons-holder .action-button{width:100%}
+  .contact-list a{padding:14px;gap:10px}
+  .contact-list div{min-width:0;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){
+  .video-wrapper video{display:none}
+  .video-wrapper::before{background:rgba(5,8,6,.5)}
+}
