@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://justicebangura.com/sitemap.xml
